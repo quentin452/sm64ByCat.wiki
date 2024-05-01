@@ -14,7 +14,7 @@ pacman -S unzip make git mingw-w64-i686-gcc mingw-w64-x86_64-gcc mingw-w64-i686-
 Obtain the source code.
 
 git clone https://github.com/quentin452/sm64ByCat.git -b nightly
-cd sm64ex
+cd sm64ByCat
 
 Copy baserom(s) for asset extraction.
 
