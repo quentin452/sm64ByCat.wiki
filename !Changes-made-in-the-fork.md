@@ -2,6 +2,8 @@ Made this : https://github.com/quentin452/sm64ByCat/wiki/Compiling-in-VsCode-Usi
 
 Made BETTERCAMERA + 60FPSPATCH BUILT IN
 
+Not need to recompile anymore for NO DRAW DISTANCE(There is a settings in display menu for it)
+
 # scripts changes
 Add format.py
 
