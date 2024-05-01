@@ -17,7 +17,6 @@ RENDER_API | GL | GL, GL_LEGACY, D3D11, D3D12 | Select rendering backend to use.
 WINDOW_API | SDL2 | SDL1, SDL2, DXGI | Select windowing backend. GL renderers force SDL1 or SDL2 and D3D renderers force DXGI for now, so you don't need to specify this.
 AUDIO_API | SDL2 | SDL1, SDL2 | Select audio backend. Keep in mind that you CANNOT mix SDL1 and SDL2.
 CONTROLLER_API | SDL2 | SDL2 | Specify list of controller backends to use. There's only one right now. Keep in mind that you CANNOT mix SDL1 and SDL2.
-NODRAWINGDISTANCE | 0 | 0, 1 | If 1, build with disabled draw distance (every object is active at all times). May affect gameplay.
 TEXTURE_FIX | 0 | 0, 1 | If 1, enable various texture-related bugfixes (e.g. fixes the smoke texture).
 EXT_OPTIONS_MENU | 1 | 0, 1 | If 1, enable Options menu. Accessed from the Pause menu by pressing R.
 EXTERNAL_DATA | 0 | 0, 1 | If 1, load textures and soundbanks from external files. Allows you to use texture packs. The default data is copied to a res folder next to the produced executable.
