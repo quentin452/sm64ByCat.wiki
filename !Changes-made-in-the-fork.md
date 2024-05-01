@@ -4,4 +4,7 @@ Made BETTERCAMERA + 60FPSPATCH BUILT IN
 
 # scripts changes
 Add format.py
+
 Add generate_compilation_database.py
+
+Add find_largest_cORhFile.py
