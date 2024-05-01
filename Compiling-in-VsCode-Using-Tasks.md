@@ -1,7 +1,7 @@
 1 : Install msys64
-2 : Open msys64 and put this command 
+2 : Open msys64 and put this command to install dependencies
 
-   pacman -S unzip make git mingw-w64-i686-gcc mingw-w64-x86_64-gcc mingw-w64-i686-glew mingw-w64-x86_64-glew mingw-w64-i686-SDL2 mingw-w64-i686-SDL mingw-w64-x86_64-SDL2 mingw-w64-x86_64-SDL python3
+      pacman -S unzip make git mingw-w64-i686-gcc mingw-w64-x86_64-gcc mingw-w64-i686-glew mingw-w64-x86_64-glew mingw-w64-i686-SDL2 mingw-w64-i686-SDL mingw-w64-x86_64-SDL2 mingw-w64-x86_64-SDL python3
 
 3 : close msys64
 4 : add an environement variable named python3 with  variable path "YOURmsys64PATH/usr/bin/python3.exe"
