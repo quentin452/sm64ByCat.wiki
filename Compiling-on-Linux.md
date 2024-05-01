@@ -1,3 +1,23 @@
+NOT SUPPORTED FOR NOW !!!!!!!!!!!!!!!!!!!!!!!!!!!
+NOT SUPPORTED FOR NOW !!!!!!!!!!!!!!!!!!!!!!!!!!!
+NOT SUPPORTED FOR NOW !!!!!!!!!!!!!!!!!!!!!!!!!!!
+NOT SUPPORTED FOR NOW !!!!!!!!!!!!!!!!!!!!!!!!!!!
+NOT SUPPORTED FOR NOW !!!!!!!!!!!!!!!!!!!!!!!!!!!
+NOT SUPPORTED FOR NOW !!!!!!!!!!!!!!!!!!!!!!!!!!!
+NOT SUPPORTED FOR NOW !!!!!!!!!!!!!!!!!!!!!!!!!!!
+NOT SUPPORTED FOR NOW !!!!!!!!!!!!!!!!!!!!!!!!!!!
+NOT SUPPORTED FOR NOW !!!!!!!!!!!!!!!!!!!!!!!!!!!
+
+
+
+
+
+
+
+
+
+
+
 Note to Windows users
 
 Do not attempt to use this guide to compile Windows binaries under WSL or Linux. It will not work. Use the "Compiling on Windows" guide.
