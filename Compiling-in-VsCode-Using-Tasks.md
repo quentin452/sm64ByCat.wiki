@@ -7,14 +7,15 @@
 3 : Close msys64.
 
 4 : Add environment variables:
-    Create an environment variable named python3 with the variable path set to "YOURmsys64PATH/usr/bin/python3.exe".
-    Create an environment variable named make with the variable path set to "YOURmsys64PATH/usr/bin/make.exe".
-    Create an environment variable named cc with the variable path set to "YOURmsys64PATH/mingw64/bin/gcc.exe".
+
+      Create an environment variable named python3 with the variable path set to "YOURmsys64PATH/usr/bin/python3.exe".
+      Create an environment variable named make with the variable path set to "YOURmsys64PATH/usr/bin/make.exe".
+      Create an environment variable named cc with the variable path set to "YOURmsys64PATH/mingw64/bin/gcc.exe".
 
 5 : Add the following paths to the Path environment variable:
 
-    "YOURmsys64PATH/usr/bin"
-    "YOURmsys64PATH/mingw64/bin"
+      "YOURmsys64PATH/usr/bin"
+      "YOURmsys64PATH/mingw64/bin"
 
 6 : Restart Visual Studio Code if it is running.
 
