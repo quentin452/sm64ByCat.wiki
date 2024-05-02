@@ -33,3 +33,5 @@ Merge "Forever Cap cheat" (https://github.com/sm64pc/sm64ex/pull/390)
 Merge "Made so that CPP can be changed with with a build flag + more" (https://github.com/sm64pc/sm64ex/pull/377)
 
 Merge "100 coin star hint" (https://github.com/sm64pc/sm64ex/pull/336)
+
+Merge "Press Start on the ending screen to reset the game" (https://github.com/sm64pc/sm64ex/pull/283)
