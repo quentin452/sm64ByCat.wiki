@@ -20,3 +20,5 @@ Merge "Update rumble functions for SDL v2.0.18+" (https://github.com/sm64pc/sm64
 Merge "Added Draw Distance option to Display settings" (https://github.com/sm64pc/sm64ex/pull/446)
 
 Merge "Add cbutton/arrow support to options menu" (https://github.com/sm64pc/sm64ex/pull/435)
+
+Merge "[Feature Request]: In-game option to choose camera mode for Bowser stages with BETTERCAMERA=1 #323" (https://github.com/sm64pc/sm64ex/pull/403)
