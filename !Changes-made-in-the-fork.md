@@ -29,3 +29,5 @@ Merge "Cheating caps" (https://github.com/sm64pc/sm64ex/pull/392)
 Merge "Forever Shell cheat" (https://github.com/sm64pc/sm64ex/pull/391)
 
 Merge "Forever Cap cheat" (https://github.com/sm64pc/sm64ex/pull/390)
+
+Merge "Made so that CPP can be changed with with a build flag + more" (https://github.com/sm64pc/sm64ex/pull/377)
