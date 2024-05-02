@@ -33,3 +33,5 @@ Merge "Forever Cap cheat" (https://github.com/sm64pc/sm64ex/pull/390)
 Merge "100 coin star hint" (https://github.com/sm64pc/sm64ex/pull/336)
 
 Merge "Press Start on the ending screen to reset the game" (https://github.com/sm64pc/sm64ex/pull/283)
+
+Merge "Added cheat: Stay in level after star" (https://github.com/sm64pc/sm64ex/pull/228) + fix timer not get hidden when hitting a star
