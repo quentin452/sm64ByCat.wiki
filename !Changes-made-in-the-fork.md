@@ -5,6 +5,7 @@ Made BETTERCAMERA + 60FPSPATCH = Dynos BUILT IN
 Not need to recompile anymore for NO DRAW DISTANCE(There is a settings in display menu for it)
 
 # scripts changes
+
 Add format.py
 
 Add generate_compilation_database.py
@@ -22,3 +23,9 @@ Merge "Added Draw Distance option to Display settings" (https://github.com/sm64p
 Merge "Add cbutton/arrow support to options menu" (https://github.com/sm64pc/sm64ex/pull/435)
 
 Merge "[Feature Request]: In-game option to choose camera mode for Bowser stages with BETTERCAMERA=1 #323" (https://github.com/sm64pc/sm64ex/pull/403)
+
+Merge "Cheating caps" (https://github.com/sm64pc/sm64ex/pull/392)
+
+Merge "Forever Shell cheat" (https://github.com/sm64pc/sm64ex/pull/391)
+
+Merge "Forever Cap cheat" (https://github.com/sm64pc/sm64ex/pull/390)
