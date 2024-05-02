@@ -1,6 +1,6 @@
-Made this : https://github.com/quentin452/sm64ByCat/wiki/Compiling-in-VsCode-Using-Tasks
+Made this wiki page : https://github.com/quentin452/sm64ByCat/wiki/Compiling-in-VsCode-Using-Tasks
 
-Made BETTERCAMERA + 60FPSPATCH BUILT IN
+Made BETTERCAMERA + 60FPSPATCH = Dynos BUILT IN
 
 Not need to recompile anymore for NO DRAW DISTANCE(There is a settings in display menu for it)
 
