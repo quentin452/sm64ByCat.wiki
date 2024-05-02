@@ -13,4 +13,5 @@ Add find_largest_cORhFile.py
 
 # Pull Requests merged from sm64pc
 
-Merge Multithreaded Audio (experimental) (https://github.com/sm64pc/sm64ex/pull/554)
+Merge "Multithreaded Audio" (https://github.com/sm64pc/sm64ex/pull/554)
+Merge "Update rumble functions for SDL v2.0.18+" (https://github.com/sm64pc/sm64ex/pull/553)
